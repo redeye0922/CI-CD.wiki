@@ -33,5 +33,6 @@ sudo apt-get install docker-ce=$VERSION_STRING docker-ce-cli=$VERSION_STRING con
 ```
 ### 설치 확인
 ``` sudo docker run hello-world ```
+### wsl 에서 docker pull 받을때 안되는 현상이 있음, 검색해서 확인해보는 중
 
 ***
