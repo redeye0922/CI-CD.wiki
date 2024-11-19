@@ -1,9 +1,9 @@
-WINDOW VERSION 확인
+#WINDOW VERSION 확인
 - WSL2는 윈도우 10버전 1903의 빌드 18362 이상에서만 사용 가능
 
-1. WSL 활성화
+#1. WSL 활성화
 //DISM으로 WSL 관련 기능 활성화
-1) dism.exe /online /enable-feature /featurename:Microsoft-Windows-Subsystem-Linux /all /norestart
+> 1) dism.exe /online /enable-feature /featurename:Microsoft-Windows-Subsystem-Linux /all /norestart
 
 //DISM으로 VirtualMachinePlatform 기능 활성화
 2) dism.exe /online /enable-feature /featurename:VirtualMachinePlatform /all /norestart
