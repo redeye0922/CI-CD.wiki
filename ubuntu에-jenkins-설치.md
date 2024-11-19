@@ -1,24 +1,25 @@
-1. root 계정 비밀번호 초기화
-> sudo passwd root
+***
+# 1. root 계정 비밀번호 초기화
+* sudo passwd root
+***
+# 2. apt update
+* sudo apt update
+***
+# 3. apt upgrade
+* sudo apt upgrade
+***
+# 4. 서버 초기 세팅 (필요한 프로그램 설치)
+> 자바 설치
+* sudo apt install openjdk-17-jdk-headless
 
-2. apt update
-> sudo apt update
+> ca인증서, crul,gnupg-agent, ifconfig, 방화벽
+* apt-get -y install apt-transport-https ca-certificates curl gnupg-agent software-properties-common net-tools ufw
 
-3. apt upgrade
-> sudo apt upgrade
+> 방화벽 8080 포트 열기
+* sudo ufw allow 8080
 
-4. 서버 초기 세팅 (필요한 프로그램 설치)
-//자바 설치
-> sudo apt install openjdk-17-jdk-headless
-
-// ca인증서, crul,gnupg-agent, ifconfig, 방화벽
-> apt-get -y install apt-transport-https ca-certificates curl gnupg-agent software-properties-common net-tools ufw
-
-// 방화벽 8080 포트 열기
-> sudo ufw allow 8080
-
-// CA-인증서 수동으로 세팅
-> echo "-----BEGIN CERTIFICATE-----
+> CA-인증서 수동으로 세팅
+* echo "-----BEGIN CERTIFICATE-----
 MIIEejCCA2KgAwIBAgIIeEwziuE8TZcwDQYJKoZIhvcNAQELBQAwOTELMAkGA1UE
 BhMCS1IxEDAOBgNVBAoTB1NvbWFuc2ExGDAWBgNVBAMTD1NvbWFuc2EgUm9vdCBD
 QTAeFw0yNDA5MjgwMDQ4MjdaFw0yNDEyMjcwMDQ4MjZaMBkxFzAVBgNVBAMTDnBr
@@ -69,22 +70,22 @@ MKzxHnSW91gFgX8Xv6d819SFBQ4fWpD9M7LVPT0GrF7oj/TlaTr7pyTwbofXZWn8
 chEPj5fIROi15OqRKcDo7kXWv50nkg==
 -----END CERTIFICATE-----" | sudo tee /usr/local/share/ca-certificates/jenkins.crt
 
-// ca-certificates 재설치
-> sudo apt install --reinstall ca-certificates
+> ca-certificates 재설치
+* sudo apt install --reinstall ca-certificates
 
-// jenkins Debian 패키지 저장소 키 추가 
->   sudo wget -O /usr/share/keyrings/jenkins-keyring.asc \
+> jenkins Debian 패키지 저장소 키 추가 
+*   sudo wget -O /usr/share/keyrings/jenkins-keyring.asc \
     https://pkg.jenkins.io/debian-stable/jenkins.io-2023.key
 
-// jenkins apt 저장소 항목 추가
->   echo "deb [signed-by=/usr/share/keyrings/jenkins-keyring.asc]" \
+> jenkins apt 저장소 항목 추가
+*   echo "deb [signed-by=/usr/share/keyrings/jenkins-keyring.asc]" \
     https://pkg.jenkins.io/debian-stable binary/ | sudo tee \
     /etc/apt/sources.list.d/jenkins.list > /dev/null
 
-// jenkins 받고 apt-key 추가
-> wget -q -O - https://pkg.jenkins.io/debian-stable/jenkins.io-2023.key | sudo apt-key add -
+> jenkins 받고 apt-key 추가
+* wget -q -O - https://pkg.jenkins.io/debian-stable/jenkins.io-2023.key | sudo apt-key add -
 
-> sudo apt update
+* sudo apt update
 
 // jenkins 설치
 > sudo apt install jenkins
@@ -96,7 +97,6 @@ chEPj5fIROi15OqRKcDo7kXWv50nkg==
 
 // jenkins 초기 비밀번호 확인하여 입력
 > sudo more /var/lib/jenkins/secrets/initialAdminPassword
-
-
+***
 
 
