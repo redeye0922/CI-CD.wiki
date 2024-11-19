@@ -18,7 +18,7 @@
 * wsl --set-default-version 2
 ***
 # 4. 윈도우용 리눅스 커널 설치
-https://wslstorestorage.blob.core.windows.net/wlsblob/wsl_update_x64.msi
+* https://wslstorestorage.blob.core.windows.net/wlsblob/wsl_update_x64.msi
 ***
 # 5. wsl 활용하여 ubuntu 설치
 >  설치 가능한 os 확인
