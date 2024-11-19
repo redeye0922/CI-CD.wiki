@@ -15,7 +15,7 @@
 ### 대부분의 운영환경은 리눅스로 되어있어 테스트 또한 운영환경과 최대한 비슷한 환경에 테스트를 진행해야 오차를 줄일 수 있다
 ***
 ## 로컬환경에서 리눅스 사용하기
-### 1. [Window wsl 사용하기](https://github.com/redeye0922/CI-CD/wiki/1.-Window-wsl-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0)
-### 2. [ubuntu 서버에 docker 설치](https://github.com/redeye0922/CI-CD/wiki/2.-ubuntu-%EC%84%9C%EB%B2%84%EC%97%90-docker-%EC%84%A4%EC%B9%98)
-### 3. [ubuntu 서버에 jenkins 설치](https://github.com/redeye0922/CI-CD/wiki/3.-ubuntu-%EC%84%9C%EB%B2%84%EC%97%90--jenkins-%EC%84%A4%EC%B9%98)
+### [1. Window wsl 사용하기](https://github.com/redeye0922/CI-CD/wiki/1.-Window-wsl-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0)
+### [2. ubuntu 서버에 docker 설치](https://github.com/redeye0922/CI-CD/wiki/2.-ubuntu-%EC%84%9C%EB%B2%84%EC%97%90-docker-%EC%84%A4%EC%B9%98)
+### [3. ubuntu 서버에 jenkins 설치](https://github.com/redeye0922/CI-CD/wiki/3.-ubuntu-%EC%84%9C%EB%B2%84%EC%97%90--jenkins-%EC%84%A4%EC%B9%98)
 ***
