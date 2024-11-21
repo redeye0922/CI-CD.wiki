@@ -35,6 +35,6 @@ sudo apt-get install docker-ce=$VERSION_STRING docker-ce-cli=$VERSION_STRING con
 ``` sudo docker run hello-world ```
 ### ~~wsl 에서 docker pull 받을때 안되는 현상이 있음, 검색해서 확인해보는 중~~ 
 ### wsl 환경보단 docker desktop을 설치해서 일어난 현상 
-### docker desktop에서 settings > Resources > WSL integration 에서 Enable integration with additional distors 둘다 활성화 시켜주면 정상동작함
+### docker desktop에서 settings > Resources > WSL integration 에서 Enable integration with additional distors 활성화해주면 정상동작  
 
 ***
